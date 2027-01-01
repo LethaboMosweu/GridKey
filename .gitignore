@@ -1,0 +1,7 @@
+/work/
+/outputs/
+/bin/
+.vs/
+*.user
+*.exe
+*.pdb
